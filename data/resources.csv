@@ -1,0 +1,5 @@
+title,category,description,link
+arXiv (cs.AI / cs.LG),Research,Open-access AI preprints,https://arxiv.org/list/cs.AI/recent
+OpenAlex,Research,Free open index of scholarly works (CC0),https://openalex.org
+Hugging Face,Models & datasets,Open models and datasets with licenses on each card,https://huggingface.co
+Zenodo,Datasets & software,Open research data and software repository,https://zenodo.org

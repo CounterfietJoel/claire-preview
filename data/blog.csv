@@ -1,0 +1,56 @@
+slug,date,title,author,category,image,summary,body,status,sample
+welcome-to-claire,2026-10-20,Welcome to CLAIRE: what an AI Integrated Campus means at KPRIET,Institute AI Champions,Announcements,assets/img/ai-robotics.webp,"CLAIRE is KPRIET's initiative to help every student, faculty member and staff member use AI with confidence and good judgment. Here is what that means and what comes next.","KPRIET has been designated an AI Integrated Campus. **CLAIRE**, the Campus-Level AI Integration and Responsible Use Ecosystem, is how we intend to earn that name: not with a label, but with skills people use every day and evidence that it is working.
+
+## One principle
+
+> AI shall support human intelligence, not replace human responsibility.
+
+Everything CLAIRE does starts from that line. AI can help us learn faster, teach better and work more efficiently. It can also be confidently wrong. The person using it stays responsible for the result.
+
+## Policy, practice, proof
+
+- **Policy:** clear guidance on where AI helps, where it needs a declaration, and where it is not allowed.
+- **Practice:** training and real use in teaching, learning, research, placements and office work.
+- **Proof:** surveys, case studies and records that show what has changed.
+
+## What comes next
+
+- A short email every two weeks from claireinitiative@kpriet.ac.in, each with one practical skill
+- Hands-on sessions for faculty, students and non-teaching staff
+- Results from our campus AI usage surveys, shared on this page
+- Stories from departments that are already using AI well
+
+## Start learning today
+
+Three free, self-paced courses are a good first step:
+
+1. [OpenAI Academy](https://academy.openai.com/), with tracks for educators and students
+2. [Prompt engineering best practices for ChatGPT](https://help.openai.com/en/articles/10032626)
+3. [Claude Academy](https://academy.claude.com/), starting with AI Fluency: Framework and foundations
+
+Have a question or something that worked well in your class or office? Write to claireinitiative@kpriet.ac.in.",published,no
+ai-literacy-for-non-teaching-staff,2026-09-05,AI literacy for our non-teaching staff,Institute AI Champions,Events,assets/img/library.webp,28 non-teaching staff and office assistants spent a hands-on session drafting letters and designing posters with AI tools.,"On 5 September 2026, 28 non-teaching staff members and office assistants took part in a session on **AI literacy and responsible use of generative AI**.
+
+## What participants did
+
+- Drafted official letters with an AI assistant, then edited them for accuracy and tone
+- Designed posters with Canva's AI features
+
+## Why it matters
+
+An AI Integrated Campus includes everyone who keeps the institution running, not only classrooms and labs. Routine drafting is where AI saves time first, and it is also where checking facts, names and dates matters most.
+
+## Two habits we practised
+
+- **Check before you send.** Read every AI-drafted line as if you wrote it yourself.
+- **Keep confidential data out.** Personal details, student records and internal documents never go into public AI tools.
+
+More sessions for staff are planned. Watch this page and the CLAIRE emails for dates.",published,no
+spot-a-fake-reference,2026-11-17,How to spot a fake reference in two minutes,Institute AI Champions,Responsible AI,,AI tools can invent papers that look real. Four quick checks catch most of them.,"AI chat tools sometimes produce references that look correct but do not exist. Before you cite anything an AI suggested, run these checks.
+
+1. **Search the exact title** in Google Scholar or Crossref. No match is a red flag.
+2. **Open the DOI** at doi.org. A fake DOI fails or points to a different paper.
+3. **Check the authors and journal.** Confirm they published that paper in that venue and year.
+4. **Read the source.** Make sure it actually says what the AI claimed it says.
+
+If a reference fails any check, do not use it.",draft,no

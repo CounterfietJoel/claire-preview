@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Integrated Campus | KPR Institute of Engineering and Technology</title>
+<meta name="description" content="How KPR Institute of Engineering and Technology integrates AI responsibly across teaching, learning, research and administration, with the evidence behind it.">
+<meta property="og:title" content="KPRIET: an AI Integrated Campus">
+<meta property="og:description" content="Policy, practice and proof of responsible AI integration at KPRIET.">
+<meta property="og:image" content="assets/img/ai-campus-badge.webp">
+<link rel="icon" href="https://kpriet.ac.in/asset/frontend/images/logo/favicon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= KPRIET GLOBAL HEADER (matches kpriet.ac.in) ================= -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <p class="tnea"><span class="long">TNEA Counselling Code: 2764</span><span class="short">TNEA: 2764</span></p>
+    <a class="tb-icon" href="tel:+917548888444" aria-label="Call admissions"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+    <a class="tb-icon" href="mailto:admission@kpriet.ac.in" aria-label="Email admissions"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+    <nav class="tb-menu" aria-label="Quick links">
+      <div class="dd"><button>Approvals</button><div class="dd-menu">
+        <a href="https://kpriet.ac.in/recognition">Recognition</a><a href="https://kpriet.ac.in/accreditation/naac">NAAC</a><a href="https://kpriet.ac.in/accreditation/ugc">UGC</a><a href="https://kpriet.ac.in/accreditation/nirf">NIRF</a><a href="https://kpriet.ac.in/accreditation/nba">NBA</a></div></div>
+      <a href="https://kpriet.ac.in/nba-dcs">NBA-DCS</a>
+      <a href="https://kpriet.ac.in/library">Library</a>
+      <a href="https://kpriet.ac.in/b-practices">Best Practices</a>
+      <div class="dd"><button>Alumni</button><div class="dd-menu"><a href="https://kpriet.ac.in/alumni">Office of Alumni (OAR)</a></div></div>
+      <div class="dd"><button>Login</button><div class="dd-menu right">
+        <a href="https://erp.kpriet.ac.in:9191/erpoperations/portal/StudentLoginV2.aspx" target="_blank" rel="noopener">Student Fee Portal</a><a href="https://erp.kpriet.ac.in:9191/erpoperations/login.aspx" target="_blank" rel="noopener">Student &amp; Staff</a></div></div>
+    </nav>
+    <a class="tb-icon" href="https://kpriet.ac.in/search" aria-label="Search kpriet.ac.in"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></a>
+    <span class="font-ctrl" aria-label="Text size">
+      <button data-font="-1" aria-label="Decrease text size">A−</button><button data-font="0" aria-label="Reset text size">A</button><button data-font="1" aria-label="Increase text size">A+</button>
+    </span>
+  </div>
+</div>
+
+<header class="mainbar">
+  <div class="mainbar-inner">
+    <a class="logo" href="https://kpriet.ac.in" aria-label="KPR Institute of Engineering and Technology home">
+      <img src="https://kpriet.ac.in/asset/frontend/images/logo/Logo%20Variation-updated.png" onerror="this.onerror=null;this.src='assets/img/kpriet-logo.webp'" alt="KPR Institute of Engineering and Technology. Learn Beyond." height="64">
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="mainnav" class="mainnav" aria-label="Main">
+      <div class="mn"><button>About</button><div class="mn-menu two-col">
+        <a href="https://kpriet.ac.in/about">The Institute</a><a href="https://kpriet.ac.in/kpr-group">The Management</a><a href="https://kpriet.ac.in/secretary">The Secretary</a><a href="https://kpriet.ac.in/principal-kpr">The Principal</a><a href="https://kpriet.ac.in/governance-new">Governance</a><a href="https://kpriet.ac.in/organizational-str">Organizational Structure</a><a href="https://kpriet.ac.in/leadership-team">Leadership Team</a><a href="https://kpriet.ac.in/about-us/vision-mission-quality-policy">Vision, Mission &amp; Core Values</a><a href="https://kpriet.ac.in/policy">Policies &amp; Strategic Plan</a><a href="https://kpriet.ac.in/statutory-committee">Statutory Committees</a><a href="https://kpriet.ac.in/pdc">Planning and Development Committee (PDC)</a></div></div>
+      <div class="mn"><button>Academics</button><div class="mn-menu two-col">
+        <a href="https://kpriet.ac.in/integration-council">AI Integration Council</a><a href="https://kpriet.ac.in/programmes">Programmes</a><a href="https://kpriet.ac.in/study-at-kpriet">Departments</a><a href="https://kpriet.ac.in/mba">Business School (MBA)</a><a href="https://kpriet.ac.in/coe">Controller of Examinations</a><a href="https://kpriet.ac.in/library-committee">Library Committee</a><a href="https://kpriet.ac.in/professional-societies">Professional Societies</a><a href="https://kpriet.ac.in/student-services/cfac">Centre for Academic Courses</a><a href="https://kpriet.ac.in/iqac">Internal Quality Assurance Cell (IQAC)</a><a href="https://kpriet.ac.in/rasc">RASC</a><a href="https://kpriet.ac.in/iso">ISO</a></div></div>
+      <div class="mn"><button>Placement</button><div class="mn-menu">
+        <a href="https://kpriet.ac.in/placement">Career Development Centre</a><a href="https://kpriet.ac.in/recruiters">Top Recruiters</a><a href="https://kpriet.ac.in/placement-statistics">Placement Statistics</a><a href="https://kpriet.ac.in/strength">Institutional Strength</a><a href="https://kpriet.ac.in/training-development">Training &amp; Development</a><a href="https://kpriet.ac.in/placement-team">Placement Team</a><a href="https://kpriet.ac.in/centre-for-training">Centre for Training</a></div></div>
+      <div class="mn"><button>Industry</button><div class="mn-menu">
+        <a href="https://kpriet.ac.in/student-services/iipc">IIPC</a><a href="https://kpriet.ac.in/student-services/ciied">CIIED</a><a href="https://kpriet.ac.in/student-services/iipc/coe">Centre of Excellences</a><a href="https://kpriet.ac.in/labs">Laboratories</a><a href="https://kpriet.ac.in/products">Product</a></div></div>
+      <div class="mn"><button>Research</button><div class="mn-menu two-col">
+        <a href="https://kpriet.ac.in/research">Research</a><a href="https://kpriet.ac.in/research-supervisors">Research Supervisors</a><a href="https://kpriet.ac.in/research-scholars">Research Scholars</a><a href="https://kpriet.ac.in/research/people-at-cfrd">People at CFRD</a><a href="https://kpriet.ac.in/research/grants-received">Grants Received</a><a href="https://kpriet.ac.in/research/publications-new">Publications</a><a href="https://kpriet.ac.in/research/IPR">Intellectual Property Rights</a><a href="https://kpriet.ac.in/conference/icc-robins">ICC - Robins</a><a href="https://kpriet.ac.in/research/thrust-areas">Thrust Areas</a><a href="https://kpriet.ac.in/research/facilities">Research Facilities</a><a href="https://kpriet.ac.in/research/funded-projects">Funded Projects</a><a href="https://kpriet.ac.in/research/phd-scholars">Ph.D. Completed Scholars</a><a href="https://kpriet.ac.in/research/patent-facilitation">Patent Facilitation Centre</a></div></div>
+      <div class="mn"><button>International</button><div class="mn-menu">
+        <a href="https://kpriet.ac.in/student-services/international-relations">Global Relations</a><a href="https://kpriet.ac.in/student-services/opportunities">Opportunities</a><a href="https://kpriet.ac.in/student-services/department-coordinators">Department Coordinators</a><a href="https://kpriet.ac.in/student-services/kpr-international">KPR International Centre</a></div></div>
+      <div class="mn"><button>Admissions</button><div class="mn-menu">
+        <a href="https://kpriet.ac.in/programmes">Programmes Offered</a><a href="https://kpriet.ac.in/admissions">Indian Admissions</a><a href="https://kpriet.ac.in/international-admissions">International Admissions</a><a href="https://kpriet.ac.in/scholarship">Merit Scholarships 2026</a></div></div>
+      <div class="mn"><button>Life at KPR</button><div class="mn-menu two-col right">
+        <a href="https://kpriet.ac.in/facility">Facilities</a><a href="https://kpriet.ac.in/sangamam">Sangamam</a><a href="https://kpriet.ac.in/ignitrron">Ignitrron</a><a href="https://kpriet.ac.in/community-services">Community Services</a><a href="https://kpriet.ac.in/student-services">Student Services</a><a href="https://kpriet.ac.in/student-services/sa">Student Affairs</a><a href="https://kpriet.ac.in/staff-services/fa">Faculty Affairs</a><a href="https://kpriet.ac.in/staff-services/staff-club">Staff Club</a><a href="https://kpriet.ac.in/staff-services/csd">Centre for Development (CSD)</a><a href="https://kpriet.ac.in/mental-health">Mental Health</a><a href="https://kpriet.ac.in/medical-centre">Medical Centre</a></div></div>
+      <div class="mn"><button>Explore more</button><div class="mn-menu mega right">
+        <div><h5>Media Spot Lights</h5><a href="https://kpriet.ac.in/kpriet-in-the-media">KPRIET in the Media</a><a href="https://kpriet.ac.in/stories">Stories</a></div><div><h5>AICTE</h5><a href="https://kpriet.ac.in/aicte-mandatory-disclosure">Mandatory Disclosure</a><a href="https://facilities.aicte-india.org/feedback/students.php">AICTE - Student Feedback</a><a href="https://facilities.aicte-india.org/feedback/faculty.php">AICTE - Faculty Feedback</a><a href="https://www.aicte.gov.in/schemes/students-development-schemes">Scholarship/Fellowship Schemes</a></div>
+        <div><h5>General Information</h5><a href="https://kpriet.ac.in/student-services/antidrug">Anti-Drug Committee</a><a href="https://kpriet.ac.in/student-services/discipline">Disciplinary Committee</a><a href="https://kpriet.ac.in/grievances">Grievance Redressal Committee</a><a href="https://kpriet.ac.in/icc">Internal Complaints Committee (ICC)</a><a href="https://kpriet.ac.in/student-services/scst">SC and ST Cell</a><a href="https://kpriet.ac.in/downloads">Downloads</a><a href="https://kpriet.ac.in/brand-guidelines">Brand Guidelines</a><a href="https://kpriet.ac.in/career">Career</a><a href="https://kpriet.ac.in/contact">Contact us</a></div>
+        <div><h5>Non-Statutory Committees</h5><a href="https://kpriet.ac.in/sdg">SDG</a><a href="https://kpriet.ac.in/hostal-affairs">Office of Hostel Affairs (OHA)</a><a href="https://kpriet.ac.in/it-sim">ITSIM</a><a href="https://kpriet.ac.in/branding">Office of Branding</a><a href="https://kpriet.ac.in/transport-committee">Transport Committee</a><a href="https://kpriet.ac.in/student-services/cac">Career Advancement Cell</a><a href="https://kpriet.ac.in/foreign-language">Centre for Foreign Languages</a><a href="https://kpriet.ac.in/skill-development">Centre for Skill Development</a><a href="https://kpriet.ac.in/magazine-newsletter">Magazine and Newsletter</a><a href="https://kpriet.ac.in/sports-committee">Sports Committee</a></div>
+        <div><h5>Community Services</h5><a href="https://kpriet.ac.in/community-services/ncc">NCC</a><a href="https://kpriet.ac.in/community-services/nss">NSS</a><a href="https://kpriet.ac.in/community-services/uba">Unnat Bharat Abhiyan</a><a href="https://kpriet.ac.in/community-services/uyir">Uyir Club</a><a href="https://kpriet.ac.in/community-services/yuva">Yi - Yuva Club</a><a href="https://kpriet.ac.in/community-services/yrc">Youth Red Cross</a></div>
+      </div></div>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= PAGE ================= -->
+<main id="main">
+
+  <section class="hero" aria-label="Introduction">
+    <canvas id="neural" aria-hidden="true"></canvas>
+    <div class="hero-glow g1"></div><div class="hero-glow g2"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot"></span> CLAIRE · Campus-Level AI Integration and Responsible Use Ecosystem</p>
+        <h1>An <span class="grad">AI Integrated</span> Campus</h1>
+        <p class="rotator">AI in <span id="rot-word">Teaching</span></p>
+        <p class="lead">AI shall support human intelligence, not replace human responsibility.</p>
+        <div class="cta">
+          <a class="btn btn-glow" href="#case">See the evidence</a>
+          <a class="btn btn-ghost" href="#policy">Read the policy</a>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+        <div class="badge-card"><img src="assets/img/ai-campus-badge.webp" alt="KPRIET, an AI Integrated Campus"></div>
+        <span class="float-chip c1">Teaching</span>
+        <span class="float-chip c2">Research</span>
+        <span class="float-chip c3">Assessment</span>
+        <span class="float-chip c4">Administration</span>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Generative AI</span><span>Responsible AI</span><span>Prompt Engineering</span><span>AI for OBE</span><span>Machine Learning</span><span>Computer Vision</span><span>Robotics</span><span>AI Literacy</span><span>Human Verification</span><span>AI Declarations</span><span>Data Protection</span><span>Industry 4.0</span>
+      <span>Generative AI</span><span>Responsible AI</span><span>Prompt Engineering</span><span>AI for OBE</span><span>Machine Learning</span><span>Computer Vision</span><span>Robotics</span><span>AI Literacy</span><span>Human Verification</span><span>AI Declarations</span><span>Data Protection</span><span>Industry 4.0</span>
+    </div>
+  </div>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="wrap subnav-inner">
+      <a href="#numbers">At a glance</a><a href="#case">Why AI campus</a><a href="#policy">Policy</a><a href="#practice">Practice</a><a href="#proof">Proof</a><a href="#responsible">Responsible AI</a><a href="#team">Our Team</a><a href="#resources">Resources</a><a href="#blog">Blog</a>
+    </div>
+  </nav>
+
+  <!-- NUMBERS -->
+  <section id="numbers" class="section numbers">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">At a glance</p><h2>AI integration in numbers</h2></div>
+      <div id="stats" class="stats" aria-live="polite"></div>
+      <p class="updated">Last updated <span id="last-updated">…</span> · <span id="data-source"></span></p>
+    </div>
+  </section>
+
+  <!-- THE CASE -->
+  <section id="case" class="section case-sec">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">Why KPRIET is an AI Integrated Campus</p><h2>AI is already part of how we teach, learn, research and work</h2><p class="muted">In October 2026 we asked our whole campus how they use AI. 2,461 students and 292 faculty and staff answered. Here is what they told us.</p></div>
+      <div id="highlights" class="hl-grid"></div>
+      <p class="hl-source">Source: KPRIET student and faculty and staff AI usage surveys, October 2026. Project, publication, patent and award counts are self-reported.</p>
+    </div>
+  </section>
+
+  <!-- POLICY -->
+  <section id="policy" class="section">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">01 · Policy</p><h2 id="policy-name">CLAIRE</h2><p class="muted"><span id="policy-version"></span> · <span id="policy-status"></span></p></div>
+
+      <div class="ppp reveal">
+        <div class="ppp-step"><span class="ppp-n">1</span><h3>Policy</h3><p>Clear rules, permissions and safeguards</p></div>
+        <svg class="ppp-arrow" viewBox="0 0 60 20" aria-hidden="true"><path d="M0 10h52M44 3l8 7-8 7"/></svg>
+        <div class="ppp-step"><span class="ppp-n">2</span><h3>Practice</h3><p>Visible, documented use in every unit</p></div>
+        <svg class="ppp-arrow" viewBox="0 0 60 20" aria-hidden="true"><path d="M0 10h52M44 3l8 7-8 7"/></svg>
+        <div class="ppp-step"><span class="ppp-n">3</span><h3>Proof</h3><p>Evidence through existing IQAC records</p></div>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile-photo reveal">
+          <img class="tile-bg" src="assets/img/ai-robotics.webp" alt="" loading="lazy">
+          <div class="tile-overlay">
+            <h3>Human-centred by design</h3>
+            <p>CLAIRE covers students, faculty, research scholars, staff and every institutional unit, and every AI-assisted output stays under human responsibility.</p>
+          </div>
+        </article>
+        <article class="tile tile-gov reveal">
+          <h3>Governance</h3>
+          <ol class="gov">
+            <li><b>AI Integration Council</b><span>Frames the policy, approves tools, standardises declarations</span></li>
+            <li><b>IQAC</b><span>Releases templates and captures evidence</span></li>
+            <li><b>Department AI Champions</b><span>Support every department and report practice</span></li>
+          </ol>
+        </article>
+        <article class="tile tile-principles reveal">
+          <h3>8 core principles</h3>
+          <ul class="principles">
+            <li><i>🧭</i>Human-centred use</li><li><i>🎓</i>Academic integrity</li><li><i>🔍</i>Transparency</li><li><i>✅</i>Accountability</li>
+            <li><i>🔒</i>Privacy &amp; data protection</li><li><i>🤝</i>Equity &amp; inclusion</li><li><i>🧠</i>Critical evaluation</li><li><i>🚀</i>Responsible innovation</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 class="sub-h reveal">AI use categories for students</h3>
+      <div class="cats">
+        <div class="cat cat-a reveal"><span class="cat-letter">A</span><h4>Open use</h4><p>Grammar, formatting, brainstorming, self-learning</p><span class="cat-rule">No declaration usually</span></div>
+        <div class="cat cat-b reveal"><span class="cat-letter">B</span><h4>Use with declaration</h4><p>Assignments, reports, coding, analysis, presentations</p><span class="cat-rule">Declare wherever applicable</span></div>
+        <div class="cat cat-c reveal"><span class="cat-letter">C</span><h4>Controlled use</h4><p>Major graded work, projects, research, sensitive data</p><span class="cat-rule">Prior permission and review</span></div>
+        <div class="cat cat-d reveal"><span class="cat-letter">D</span><h4>Prohibited</h4><p>Cheating, fake data or references, exam misuse, impersonation</p><span class="cat-rule">Not allowed</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="practice" class="section dark">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">02 · Practice</p><h2>AI in action across the campus</h2><p class="muted">How our faculty, staff and students use AI in their everyday work.</p></div>
+
+      <div id="practice-areas" class="pa-grid"></div>
+      <p class="pa-source">Share of respondents in the October 2026 surveys of faculty and staff (n = 292) and students (n = 2,461). Student learning figures are of the 2,378 students who use AI.</p>
+
+      <div class="practice-grid">
+        <div class="reveal">
+          <h3 class="sub-h">Capacity building</h3>
+          <div class="filter" role="group" aria-label="Filter sessions">
+            <button class="on" data-filter="all">All</button><button data-filter="completed">Completed</button><button data-filter="planned">Planned</button>
+          </div>
+          <ol id="events" class="timeline"></ol>
+        </div>
+        <div class="reveal">
+          <h3 class="sub-h">Research and innovation</h3>
+          <div id="research" class="mini-cards"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section id="proof" class="section">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">03 · Proof</p><h2>Evidence, not announcements</h2><p class="muted">Every chart shows who responded, how many and when. Results are reported in aggregate only.</p></div>
+      <div id="survey" class="reveal"></div>
+
+
+      <h3 class="sub-h reveal">Roadmap</h3>
+      <ol id="roadmap" class="roadmap reveal"></ol>
+    </div>
+  </section>
+
+  <!-- RESPONSIBLE -->
+  <section id="responsible" class="section responsible">
+    <div class="wrap">
+      <div class="section-head reveal light"><p class="kicker">04 · Responsible AI</p><h2>Three habits we expect from everyone</h2></div>
+      <div class="habits">
+        <div class="habit reveal"><div class="habit-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Declare</h3><p>Which tool, for what purpose, and how the output was verified, using the IQAC format.</p></div>
+        <div class="habit reveal"><div class="habit-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11l2 2 4-4"/></svg></div><h3>Verify</h3><p>Check facts, technical correctness and references before AI-assisted content is used.</p></div>
+        <div class="habit reveal"><div class="habit-icon"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Protect data</h3><p>Never upload question papers, marks, exam data, HR records or personal data to public AI tools.</p></div>
+      </div>
+      <p class="report reveal">To raise a concern about AI misuse, contact the AI Integration Council<span id="contact"></span>.</p>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section team">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">05 · Our Team</p><h2>AI Integration Council</h2><p class="muted">The people who steer CLAIRE across KPRIET and support departments, faculty and students.</p></div>
+      <div id="team-list" class="team-grid"></div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" class="section">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">06 · Resources</p><h2>For faculty and students</h2></div>
+      <div id="resources-list" class="res-grid"></div>
+    </div>
+  </section>
+  <!-- BLOG -->
+  <section id="blog" class="section blog">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">07 · Blog</p><h2>News and notes from CLAIRE</h2><p class="muted">Practical tips, session reports and stories from departments.</p></div>
+      <div id="blog-latest" class="post-grid"></div>
+      <p class="blog-more"><a class="btn btn-solid" href="blog.html">All posts →</a></p>
+    </div>
+  </section>
+</main>
+
+<!-- ================= KPRIET GLOBAL FOOTER (matches kpriet.ac.in) ================= -->
+<div class="apply-band">
+  <a class="pill-btn white" href="https://kpriet.ac.in/admissions">Apply</a>
+  <a class="pill-btn green" href="https://kpriet.ac.in/contact?utm_source=website&amp;utm_medium=organic">Enquire now</a>
+</div>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="f-logo"><img src="https://kpriet.ac.in/asset/frontend/images/logo/logo-footer-white.png" onerror="this.onerror=null;this.src='assets/img/kpriet-logo-footer.webp'" alt="KPRIET" loading="lazy"></div>
+    <div class="f-col"><h5>Quick Links</h5>
+      <a href="https://kpriet.ac.in/stories">News</a><a href="https://kpriet.ac.in/happenings">Events</a><a href="https://kpriet.ac.in/gallery">Gallery</a><a href="https://kpriet.ac.in/products">Products</a><a href="https://kpriet.ac.in/downloads">Downloads</a><a href="https://kpriet.ac.in/asset/frontend/pdf/general/campusmap_kpriet-1.pdf">Maps</a><a href="https://kpriet.ac.in/asset/frontend/pdf/general/AU-faculty.pdf">AU Faculty List</a></div>
+    <div class="f-col"><h5>Study With Us</h5>
+      <a href="https://kpriet.ac.in/ug-course">Undergraduate Programmes</a><a href="https://kpriet.ac.in/pg-course">Postgraduate Programmes</a><a href="https://kpriet.ac.in/research">Research Programmes (CFRD)</a><a href="https://kpriet.ac.in/contact/?utm_source=website&amp;utm_medium=organic">Applying to KPRIET</a><a href="https://kpriet.ac.in/eligibility">Eligibility</a></div>
+    <div class="f-col"><h5>Life at KPRIET</h5>
+      <a href="https://kpriet.ac.in/student-services">Student Services</a><a href="https://kpriet.ac.in/physical-education">Sports Life</a><a href="https://kpriet.ac.in/opportunities">Opportunities</a><a href="https://kpriet.ac.in/library">Library</a><a href="https://kpriet.ac.in/transport">Transport</a><a href="https://kpriet.ac.in/cftie">CFTIE</a><a href="https://kpriet.ac.in/career">Career</a></div>
+    <div class="f-col"><h5>Approvals</h5>
+      <a href="https://kpriet.ac.in/recognition">Recognition</a><a href="https://kpriet.ac.in/accreditation/naac">NAAC</a><a href="https://kpriet.ac.in/accreditation/ugc">UGC</a><a href="https://kpriet.ac.in/accreditation/nirf">NIRF</a><a href="https://kpriet.ac.in/accreditation/nba">NBA</a><a href="https://kpriet.ac.in/aicte-mandatory-disclosure">AICTE Mandatory Disclosure</a><a href="https://facilities.aicte-india.org/feedback/students.php">AICTE - Student Feedback</a><a href="https://facilities.aicte-india.org/feedback/faculty.php">AICTE - Faculty Feedback</a></div>
+    <div class="f-col"><h5>General Information</h5>
+      <a href="https://kpriet.ac.in/grievances">Grievance Redressal Committee</a><a href="https://kpriet.ac.in/icc">Internal Complaints Committee (ICC)</a><a href="https://kpriet.ac.in/student-services/scst">SC and ST Cell</a><a href="https://kpriet.ac.in/asset/frontend/pdf/general/CAMPUS%20SECURITY%20AUDIT%20CHECKLIST%20-%20NOV%202026.pdf">Campus Security Audit</a><a href="https://kpriet.ac.in/help-desk">Help Desk</a><a href="https://kpriet.ac.in/contact?utm_source=website&amp;utm_medium=organic">Contact</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>Copyright © 2026 KPR Institute of Engineering and Technology <a href="https://kpriet.ac.in/privacy-policy">Terms and Privacy</a> · <a href="https://kpriet.ac.in/policy">Policy</a> · <a href="https://kpriet.ac.in/phishing">Phishing</a> · Registration Code: 00192, UGC Approved</p>
+    <div class="social">
+      <a href="https://www.facebook.com/KPRIETonline" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/kprietonline/" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a>
+      <a href="https://twitter.com/kprietonline" aria-label="X"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+      <a href="https://www.linkedin.com/school/kprietonline" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2"/><path d="M11 21V9h4v2a4 4 0 0 1 6 3v7h-4v-6a2 2 0 0 0-4 0v6z"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCMCglqBwW_IghjFuLQzAEBg" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a>
+    </div>
+  </div>
+  <p class="footer-note">AI Integrated Campus page maintained by the AI Integration Council with IQAC. External resources link to their original sources and are not endorsed by or affiliated with KPRIET.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="data/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ui.js"></script>
+</body>
+</html>

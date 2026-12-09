@@ -1,0 +1,19 @@
+icon,area,group,item,pct
+🎓,Teaching preparation,"Faculty and staff, n = 292",Case studies and real-world examples,75
+🎓,Teaching preparation,"Faculty and staff, n = 292",Presentations,67
+🎓,Teaching preparation,"Faculty and staff, n = 292",Diagrams and visuals,62
+📝,Assessment design,"Faculty and staff, n = 292",Quizzes and MCQs,73
+📝,Assessment design,"Faculty and staff, n = 292",Application-level (HOTS) questions,61
+📝,Assessment design,"Faculty and staff, n = 292",Question paper preparation,52
+🧑‍🏫,In the classroom,"Faculty and staff, n = 292",Demonstrated AI tools live in class,65
+🧑‍🏫,In the classroom,"Faculty and staff, n = 292",Set activities that require AI,54
+🧑‍🏫,In the classroom,"Faculty and staff, n = 292",Taught AI applications in their subject,50
+🔬,Research,"Faculty and staff, n = 292",Literature search and review,71
+🔬,Research,"Faculty and staff, n = 292",Research gap identification,65
+🔬,Research,"Faculty and staff, n = 292",Research methodology,48
+📚,Student learning,"Students, n = 2,461",Use AI mainly to understand concepts and practise,56
+📚,Student learning,"Students, n = 2,461",Use AI often for exam preparation,44
+📚,Student learning,"Students, n = 2,461",Use AI often to learn software tools,37
+🛠️,Student projects,"Students, n = 2,461",Built an AI project this year,73
+🛠️,Student projects,"Students, n = 2,461",Final-year students with an AI project,85
+🛠️,Student projects,"Students, n = 2,461",Took part in an AI hackathon,48
